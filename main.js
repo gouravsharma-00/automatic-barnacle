@@ -1,6 +1,7 @@
 import express from 'express'
 
 const app = express()
+app.use(express.json());
 
 // Route for GET requests
 app.get('/', (req, res) => {
