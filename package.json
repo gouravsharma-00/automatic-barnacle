@@ -1,0 +1,26 @@
+{
+  "name": "anthophila",
+  "version": "1.0.0",
+  "description": "meta webhook",
+  "keywords": [
+    "webhook"
+  ],
+  "homepage": "https://github.com/gouravsharma-00/automatic-barnacle#readme",
+  "bugs": {
+    "url": "https://github.com/gouravsharma-00/automatic-barnacle/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/gouravsharma-00/automatic-barnacle.git"
+  },
+  "license": "MIT",
+  "author": "gouravsharma-00",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
